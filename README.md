@@ -2,7 +2,7 @@
 
 **Geomatics Engineering Student At MSE | GIS, Remote Sensing & Spatial Data Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/rouaremadi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rouaremadi)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](rouaremadi5@gmail.com)
 
 ---
@@ -130,7 +130,7 @@ I'm always interested in discussing:
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me on [LinkedIn](linkedin.com/in/rouaremadi).*
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me on [LinkedIn](https://www.linkedin.com/in/rouaremadi).*
 
 ---
 
